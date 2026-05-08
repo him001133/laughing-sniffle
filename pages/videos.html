@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How-To Videos - ModernHub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">ModernHub</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="movies.html">Movie Reviews</a></li>
+                <li><a href="videos.html" class="active">How-To Videos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="blog-header" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+        <div class="container">
+            <h1>How-To Videos</h1>
+            <p>Step-by-step tutorials to help you learn new skills</p>
+        </div>
+    </header>
+
+    <!-- Ad Space -->
+    <div class="container">
+        <div class="ad-space">
+            <p class="ad-label">Advertisement</p>
+            <div class="ad-placeholder">Ad Space (Google Adsense / Course Affiliate)</div>
+        </div>
+    </div>
+
+    <!-- Video Grid -->
+    <section class="latest-posts">
+        <div class="container">
+            <div class="video-grid">
+                <!-- Video 1 -->
+                <article class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <span class="post-category" style="background: #10b981;">Finance</span>
+                        <h3 class="video-title">How to Create a Budget That Actually Works</h3>
+                        <p class="video-description">Learn the 50/30/20 rule and master your personal finances with this simple budgeting method.</p>
+                        <div class="video-duration">⏱️ 12 minutes</div>
+                        <a href="#" onclick="trackAffiliateClick('budget-course', 'Budgeting Course')" class="affiliate-btn" style="margin-top: 1rem;">
+                            Get Full Course →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Video 2 -->
+                <article class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <span class="post-category" style="background: #8b5cf6;">Technology</span>
+                        <h3 class="video-title">Build Your First Website in 30 Minutes</h3>
+                        <p class="video-description">Complete beginner's guide to HTML, CSS, and deploying your site for free on GitHub Pages.</p>
+                        <div class="video-duration">⏱️ 28 minutes</div>
+                        <a href="#" onclick="trackAffiliateClick('web-dev-course', 'Web Development Course')" class="affiliate-btn" style="margin-top: 1rem;">
+                            Learn Web Development →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Video 3 -->
+                <article class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #fbbf24, #f59e0b);">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <span class="post-category" style="background: #ef4444;">Health</span>
+                        <h3 class="video-title">10-Minute Morning Workout Routine</h3>
+                        <p class="video-description">Start your day right with this energizing full-body workout that requires no equipment.</p>
+                        <div class="video-duration">⏱️ 10 minutes</div>
+                        <a href="#" onclick="trackAffiliateClick('fitness-program', 'Fitness Program')" class="affiliate-btn" style="margin-top: 1rem;">
+                            Get Full Workout Plan →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Video 4 -->
+                <article class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #34d399, #059669);">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <span class="post-category" style="background: #06b6d4;">Cooking</span>
+                        <h3 class="video-title">5 Healthy Meal Prep Ideas for the Week</h3>
+                        <p class="video-description">Save time and eat healthy with these delicious meal prep recipes you can make in one afternoon.</p>
+                        <div class="video-duration">⏱️ 18 minutes</div>
+                        <a href="#" onclick="trackAffiliateClick('meal-plan', 'Meal Planning Guide')" class="affiliate-btn" style="margin-top: 1rem;">
+                            Get Meal Plans →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Video 5 -->
+                <article class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #ec4899, #8b5cf6);">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <span class="post-category" style="background: #f59e0b;">Photography</span>
+                        <h3 class="video-title">Smartphone Photography Masterclass</h3>
+                        <p class="video-description">Take stunning photos with just your phone. Learn composition, lighting, and editing tricks.</p>
+                        <div class="video-duration">⏱️ 22 minutes</div>
+                        <a href="#" onclick="trackAffiliateClick('photo-course', 'Photography Course')" class="affiliate-btn" style="margin-top: 1rem;">
+                            Master Photography →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Video 6 -->
+                <article class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #14b8a6, #0891b2);">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <span class="post-category" style="background: #6366f1;">Productivity</span>
+                        <h3 class="video-title">Time Management Techniques That Work</h3>
+                        <p class="video-description">Boost your productivity with proven methods like Pomodoro, time blocking, and the Eisenhower Matrix.</p>
+                        <div class="video-duration">⏱️ 15 minutes</div>
+                        <a href="#" onclick="trackAffiliateClick('productivity-tool', 'Productivity App')" class="affiliate-btn" style="margin-top: 1rem;">
+                            Try Recommended Tools →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Channel Section -->
+    <section class="features" style="background: #ff0000; color: white;">
+        <div class="container" style="text-align: center;">
+            <div style="font-size: 4rem; margin-bottom: 1rem;">📺</div>
+            <h2 style="margin-bottom: 1rem;">Subscribe to Our YouTube Channel</h2>
+            <p style="margin-bottom: 2rem; opacity: 0.9; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Get weekly tutorials, tips, and exclusive content delivered straight to your feed
+            </p>
+            <a href="#" class="btn btn-primary" style="background: white; color: #ff0000;">
+                Subscribe Now →
+            </a>
+        </div>
+    </section>
+
+    <!-- Online Courses Affiliate Section -->
+    <section class="latest-posts">
+        <div class="container">
+            <h2 class="section-title">Recommended Online Courses</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Complete Web Development Bootcamp</h3>
+                    <p>Learn HTML, CSS, JavaScript, React, Node.js and more</p>
+                    <a href="#" onclick="trackAffiliateClick('udemy-webdev', 'Udemy Course')" class="affiliate-btn">View Course →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Data Science & Machine Learning</h3>
+                    <p>Master Python, data analysis, and AI fundamentals</p>
+                    <a href="#" onclick="trackAffiliateClick('coursera-datascience', 'Coursera Course')" class="affiliate-btn">View Course →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Digital Marketing Masterclass</h3>
+                    <p>SEO, social media, email marketing, and analytics</p>
+                    <a href="#" onclick="trackAffiliateClick('skillshare-marketing', 'Skillshare Course')" class="affiliate-btn">View Course →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>ModernHub</h4>
+                    <p>Your trusted source for quality content and useful tools.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../pages/blogs.html">Blogs</a></li>
+                        <li><a href="../pages/tools.html">Tools</a></li>
+                        <li><a href="../pages/movies.html">Movie Reviews</a></li>
+                        <li><a href="../pages/videos.html">Videos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Monetization</h4>
+                    <ul>
+                        <li><a href="#">Affiliate Partners</a></li>
+                        <li><a href="#">Advertise With Us</a></li>
+                        <li><a href="#">Sponsored Content</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ModernHub. All rights reserved.</p>
+                <p class="disclosure">Disclosure: This site contains affiliate links. We may earn a commission if you make a purchase through our links.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Tools - ModernHub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">ModernHub</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="tools.html" class="active">Tools</a></li>
+                <li><a href="movies.html">Movie Reviews</a></li>
+                <li><a href="videos.html">How-To Videos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="blog-header">
+        <div class="container">
+            <h1>Financial Calculators</h1>
+            <p>Powerful tools to help you plan your finances</p>
+        </div>
+    </header>
+
+    <!-- Ad Space -->
+    <div class="container">
+        <div class="ad-space">
+            <p class="ad-label">Advertisement</p>
+            <div class="ad-placeholder">Ad Space (Google Adsense / Financial Services Affiliate)</div>
+        </div>
+    </div>
+
+    <!-- Calculator Section -->
+    <section class="features">
+        <div class="container">
+            <div class="calculator-container">
+                <div class="calculator-tabs">
+                    <button class="calculator-tab active" data-form="loanCalculator">Loan Calculator</button>
+                    <button class="calculator-tab" data-form="investmentCalculator">Investment Calculator</button>
+                    <button class="calculator-tab" data-form="savingsCalculator">Savings Calculator</button>
+                </div>
+
+                <!-- Loan Calculator -->
+                <div id="loanCalculator" class="calculator-form active">
+                    <h2 style="margin-bottom: 1.5rem;">Loan Calculator</h2>
+                    <div class="form-group">
+                        <label for="loanAmount">Loan Amount ($)</label>
+                        <input type="number" id="loanAmount" placeholder="e.g., 250000" value="250000">
+                    </div>
+                    <div class="form-group">
+                        <label for="loanRate">Annual Interest Rate (%)</label>
+                        <input type="number" id="loanRate" placeholder="e.g., 4.5" step="0.1" value="4.5">
+                    </div>
+                    <div class="form-group">
+                        <label for="loanYears">Loan Term (Years)</label>
+                        <input type="number" id="loanYears" placeholder="e.g., 30" value="30">
+                    </div>
+                    <button onclick="calculateLoan()" class="btn btn-primary" style="width: 100%;">Calculate</button>
+                    <div id="loanResult" class="calc-result"></div>
+                    
+                    <!-- Affiliate Product -->
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: #f0fdf4; border-radius: 8px; border-left: 4px solid #22c55e;">
+                        <h4 style="color: #166534; margin-bottom: 0.5rem;">💡 Best Loan Rates</h4>
+                        <p style="color: #15803d; margin-bottom: 1rem;">Compare personalized loan rates from our trusted partners</p>
+                        <a href="#" onclick="trackAffiliateClick('loan-partner-1', 'Loan Comparison')" class="affiliate-btn">Compare Loan Rates →</a>
+                    </div>
+                </div>
+
+                <!-- Investment Calculator -->
+                <div id="investmentCalculator" class="calculator-form">
+                    <h2 style="margin-bottom: 1.5rem;">Investment Calculator</h2>
+                    <div class="form-group">
+                        <label for="investAmount">Initial Investment ($)</label>
+                        <input type="number" id="investAmount" placeholder="e.g., 10000" value="10000">
+                    </div>
+                    <div class="form-group">
+                        <label for="investRate">Annual Return Rate (%)</label>
+                        <input type="number" id="investRate" placeholder="e.g., 7" step="0.1" value="7">
+                    </div>
+                    <div class="form-group">
+                        <label for="investYears">Investment Period (Years)</label>
+                        <input type="number" id="investYears" placeholder="e.g., 20" value="20">
+                    </div>
+                    <div class="form-group">
+                        <label for="monthlyContribution">Monthly Contribution ($)</label>
+                        <input type="number" id="monthlyContribution" placeholder="e.g., 500" value="500">
+                    </div>
+                    <button onclick="calculateInvestment()" class="btn btn-primary" style="width: 100%;">Calculate</button>
+                    <div id="investResult" class="calc-result"></div>
+                    
+                    <!-- Affiliate Product -->
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: #eff6ff; border-radius: 8px; border-left: 4px solid #3b82f6;">
+                        <h4 style="color: #1e40af; margin-bottom: 0.5rem;">📈 Start Investing Today</h4>
+                        <p style="color: #1e3a8a; margin-bottom: 1rem;">Open a brokerage account with our recommended platform</p>
+                        <a href="#" onclick="trackAffiliateClick('invest-platform-1', 'Investment Platform')" class="affiliate-btn">Open Account →</a>
+                    </div>
+                </div>
+
+                <!-- Savings Calculator -->
+                <div id="savingsCalculator" class="calculator-form">
+                    <h2 style="margin-bottom: 1.5rem;">Savings Calculator</h2>
+                    <div class="form-group">
+                        <label for="currentSavings">Current Savings ($)</label>
+                        <input type="number" id="currentSavings" placeholder="e.g., 5000" value="5000">
+                    </div>
+                    <div class="form-group">
+                        <label for="monthlySavings">Monthly Contribution ($)</label>
+                        <input type="number" id="monthlySavings" placeholder="e.g., 300" value="300">
+                    </div>
+                    <div class="form-group">
+                        <label for="savingsRate">Annual Interest Rate (%)</label>
+                        <input type="number" id="savingsRate" placeholder="e.g., 3.5" step="0.1" value="3.5">
+                    </div>
+                    <div class="form-group">
+                        <label for="savingsYears">Time Period (Years)</label>
+                        <input type="number" id="savingsYears" placeholder="e.g., 10" value="10">
+                    </div>
+                    <div class="form-group">
+                        <label for="savingsGoal">Savings Goal ($)</label>
+                        <input type="number" id="savingsGoal" placeholder="e.g., 50000" value="50000">
+                    </div>
+                    <button onclick="calculateSavings()" class="btn btn-primary" style="width: 100%;">Calculate</button>
+                    <div id="savingsResult" class="calc-result"></div>
+                    
+                    <!-- Affiliate Product -->
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: #fef3c7; border-radius: 8px; border-left: 4px solid #f59e0b;">
+                        <h4 style="color: #92400e; margin-bottom: 0.5rem;">💰 High-Yield Savings Accounts</h4>
+                        <p style="color: #78350f; margin-bottom: 1rem;">Earn up to 5% APY with our partner banks</p>
+                        <a href="#" onclick="trackAffiliateClick('savings-account-1', 'High-Yield Savings')" class="affiliate-btn">View Best Rates →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Tools Grid -->
+    <section class="latest-posts">
+        <div class="container">
+            <h2 class="section-title">More Tools Coming Soon</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">💳</div>
+                    <h3>Credit Card Payoff Calculator</h3>
+                    <p>Plan your credit card debt repayment strategy</p>
+                    <span class="tool-link" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</span>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🏠</div>
+                    <h3>Mortgage Affordability Calculator</h3>
+                    <p>Find out how much house you can afford</p>
+                    <span class="tool-link" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</span>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📊</div>
+                    <h3>Retirement Planner</h3>
+                    <p>Plan for a comfortable retirement</p>
+                    <span class="tool-link" style="opacity: 0.5; cursor: not-allowed;">Coming Soon</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>ModernHub</h4>
+                    <p>Your trusted source for quality content and useful tools.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../pages/blogs.html">Blogs</a></li>
+                        <li><a href="../pages/tools.html">Tools</a></li>
+                        <li><a href="../pages/movies.html">Movie Reviews</a></li>
+                        <li><a href="../pages/videos.html">Videos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Monetization</h4>
+                    <ul>
+                        <li><a href="#">Affiliate Partners</a></li>
+                        <li><a href="#">Advertise With Us</a></li>
+                        <li><a href="#">Sponsored Content</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ModernHub. All rights reserved.</p>
+                <p class="disclosure">Disclosure: This site contains affiliate links. We may earn a commission if you make a purchase through our links.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

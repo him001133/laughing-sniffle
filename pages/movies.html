@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Reviews - ModernHub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">ModernHub</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="movies.html" class="active">Movie Reviews</a></li>
+                <li><a href="videos.html">How-To Videos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="blog-header" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+        <div class="container">
+            <h1>Movie Reviews</h1>
+            <p>Honest reviews and ratings for the latest releases and classics</p>
+        </div>
+    </header>
+
+    <!-- Ad Space -->
+    <div class="container">
+        <div class="ad-space">
+            <p class="ad-label">Advertisement</p>
+            <div class="ad-placeholder">Ad Space (Google Adsense / Streaming Service Affiliate)</div>
+        </div>
+    </div>
+
+    <!-- Movie Reviews Grid -->
+    <section class="latest-posts">
+        <div class="container">
+            <div class="movie-grid">
+                <!-- Movie 1 -->
+                <article class="movie-card">
+                    <div class="movie-poster">🎬</div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Dune: Part Two (2024)</h3>
+                        <div class="movie-meta">
+                            <span>Sci-Fi • Adventure</span>
+                            <span>2h 46m</span>
+                        </div>
+                        <div class="movie-rating">
+                            <span class="stars">★★★★★</span>
+                            <span>9/10</span>
+                        </div>
+                        <p class="movie-description">
+                            Denis Villeneuve delivers a masterpiece of epic proportions. 
+                            Stunning visuals, powerful performances, and a compelling story 
+                            make this a must-watch theatrical experience.
+                        </p>
+                        <a href="#" onclick="trackAffiliateClick('streaming-dune', 'Streaming Rental')" class="affiliate-btn">
+                            Watch on Prime Video →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Movie 2 -->
+                <article class="movie-card">
+                    <div class="movie-poster" style="background: linear-gradient(135deg, #f093fb, #f5576c);">🦸</div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">The Batman (2022)</h3>
+                        <div class="movie-meta">
+                            <span>Action • Crime</span>
+                            <span>2h 56m</span>
+                        </div>
+                        <div class="movie-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>8.5/10</span>
+                        </div>
+                        <p class="movie-description">
+                            Robert Pattinson shines in this dark, noir-inspired take on the 
+                            Caped Crusader. A gripping detective story with outstanding cinematography.
+                        </p>
+                        <a href="#" onclick="trackAffiliateClick('streaming-batman', 'HBO Max Subscription')" class="affiliate-btn">
+                            Stream on HBO Max →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Movie 3 -->
+                <article class="movie-card">
+                    <div class="movie-poster" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">🚀</div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Oppenheimer (2023)</h3>
+                        <div class="movie-meta">
+                            <span>Biography • Drama</span>
+                            <span>3h 0m</span>
+                        </div>
+                        <div class="movie-rating">
+                            <span class="stars">★★★★★</span>
+                            <span>9.5/10</span>
+                        </div>
+                        <p class="movie-description">
+                            Christopher Nolan's biographical thriller is a tour de force. 
+                            Cillian Murphy delivers a career-defining performance as the 
+                            father of the atomic bomb.
+                        </p>
+                        <a href="#" onclick="trackAffiliateClick('streaming-oppenheimer', 'Digital Purchase')" class="affiliate-btn">
+                            Buy/Rent on Apple TV →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Movie 4 -->
+                <article class="movie-card">
+                    <div class="movie-poster" style="background: linear-gradient(135deg, #fa709a, #fee140);">🕷️</div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Spider-Man: Across the Spider-Verse</h3>
+                        <div class="movie-meta">
+                            <span>Animation • Action</span>
+                            <span>2h 20m</span>
+                        </div>
+                        <div class="movie-rating">
+                            <span class="stars">★★★★★</span>
+                            <span>9/10</span>
+                        </div>
+                        <p class="movie-description">
+                            A visual spectacle that pushes the boundaries of animation. 
+                            The multiverse story is engaging, emotional, and sets up an 
+                            exciting sequel.
+                        </p>
+                        <a href="#" onclick="trackAffiliateClick('streaming-spiderverse', 'Netflix Subscription')" class="affiliate-btn">
+                            Stream on Netflix →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Movie 5 -->
+                <article class="movie-card">
+                    <div class="movie-poster" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">🎭</div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Poor Things (2023)</h3>
+                        <div class="movie-meta">
+                            <span>Comedy • Drama</span>
+                            <span>2h 21m</span>
+                        </div>
+                        <div class="movie-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>8/10</span>
+                        </div>
+                        <p class="movie-description">
+                            Emma Stone gives an Oscar-worthy performance in this bizarre 
+                            and brilliant tale. Yorgos Lanthimos creates a unique world 
+                            that's both strange and captivating.
+                        </p>
+                        <a href="#" onclick="trackAffiliateClick('streaming-poorthings', 'Hulu Subscription')" class="affiliate-btn">
+                            Stream on Hulu →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Movie 6 -->
+                <article class="movie-card">
+                    <div class="movie-poster" style="background: linear-gradient(135deg, #ff9a9e, #fecfef);">🔫</div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">John Wick: Chapter 4</h3>
+                        <div class="movie-meta">
+                            <span>Action • Thriller</span>
+                            <span>2h 49m</span>
+                        </div>
+                        <div class="movie-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>8.5/10</span>
+                        </div>
+                        <p class="movie-description">
+                            Keanu Reeves returns for another adrenaline-fueled adventure. 
+                            The action sequences are breathtaking, and the global setting 
+                            adds epic scale to the franchise.
+                        </p>
+                        <a href="#" onclick="trackAffiliateClick('streaming-johnwick', 'Starz Subscription')" class="affiliate-btn">
+                            Stream on Starz →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Streaming Deals Section -->
+    <section class="features" style="background: #1f2937;">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Best Streaming Deals</h2>
+            <div class="features-grid">
+                <div class="feature-card" style="background: #374151;">
+                    <div class="feature-icon">📺</div>
+                    <h3 style="color: white;">Disney+ Bundle</h3>
+                    <p style="color: #9ca3af;">Get Disney+, Hulu, and ESPN+ for one low price</p>
+                    <a href="#" onclick="trackAffiliateClick('disney-bundle', 'Disney+ Bundle')" class="affiliate-btn">Subscribe Now →</a>
+                </div>
+                <div class="feature-card" style="background: #374151;">
+                    <div class="feature-icon">🎬</div>
+                    <h3 style="color: white;">Prime Video</h3>
+                    <p style="color: #9ca3af;">Free shipping + thousands of movies included</p>
+                    <a href="#" onclick="trackAffiliateClick('prime-video', 'Amazon Prime')" class="affiliate-btn">Start Free Trial →</a>
+                </div>
+                <div class="feature-card" style="background: #374151;">
+                    <div class="feature-icon">🍿</div>
+                    <h3 style="color: white;">Netflix Premium</h3>
+                    <p style="color: #9ca3af;">4K streaming with no ads on all devices</p>
+                    <a href="#" onclick="trackAffiliateClick('netflix-premium', 'Netflix')" class="affiliate-btn">Join Netflix →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>ModernHub</h4>
+                    <p>Your trusted source for quality content and useful tools.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../pages/blogs.html">Blogs</a></li>
+                        <li><a href="../pages/tools.html">Tools</a></li>
+                        <li><a href="../pages/movies.html">Movie Reviews</a></li>
+                        <li><a href="../pages/videos.html">Videos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Monetization</h4>
+                    <ul>
+                        <li><a href="#">Affiliate Partners</a></li>
+                        <li><a href="#">Advertise With Us</a></li>
+                        <li><a href="#">Sponsored Content</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ModernHub. All rights reserved.</p>
+                <p class="disclosure">Disclosure: This site contains affiliate links. We may earn a commission if you make a purchase through our links.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
