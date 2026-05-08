@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs - ModernHub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">ModernHub</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="blogs.html" class="active">Blogs</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="movies.html">Movie Reviews</a></li>
+                <li><a href="videos.html">How-To Videos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <header class="blog-header">
+        <div class="container">
+            <h1>Our Blog</h1>
+            <p>Insightful articles on finance, technology, lifestyle, and more</p>
+        </div>
+    </header>
+
+    <!-- Ad Space -->
+    <div class="container">
+        <div class="ad-space">
+            <p class="ad-label">Advertisement</p>
+            <div class="ad-placeholder">Ad Space (Google Adsense / Affiliate Banner)</div>
+        </div>
+    </div>
+
+    <!-- Blog Filters -->
+    <div class="container">
+        <div class="blog-filters">
+            <button class="filter-btn active" onclick="filterBlogs('all')">All</button>
+            <button class="filter-btn" onclick="filterBlogs('finance')">Finance</button>
+            <button class="filter-btn" onclick="filterBlogs('technology')">Technology</button>
+            <button class="filter-btn" onclick="filterBlogs('entertainment')">Entertainment</button>
+            <button class="filter-btn" onclick="filterBlogs('health')">Health</button>
+            <button class="filter-btn" onclick="filterBlogs('investing')">Investing</button>
+        </div>
+    </div>
+
+    <!-- Blog Grid -->
+    <section class="latest-posts">
+        <div class="container">
+            <div class="posts-grid" id="blogGrid">
+                <!-- Dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="features" style="background: linear-gradient(135deg, #4f46e5, #06b6d4); color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="margin-bottom: 1rem;">Subscribe to Our Newsletter</h2>
+            <p style="margin-bottom: 2rem; opacity: 0.9;">Get the latest posts delivered right to your inbox</p>
+            <form onsubmit="return subscribeNewsletter(document.getElementById('email').value)" style="max-width: 500px; margin: 0 auto; display: flex; gap: 1rem;">
+                <input type="email" id="email" placeholder="Enter your email" required style="flex: 1; padding: 0.75rem; border-radius: 6px; border: none; font-size: 1rem;">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>ModernHub</h4>
+                    <p>Your trusted source for quality content and useful tools.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../pages/blogs.html">Blogs</a></li>
+                        <li><a href="../pages/tools.html">Tools</a></li>
+                        <li><a href="../pages/movies.html">Movie Reviews</a></li>
+                        <li><a href="../pages/videos.html">Videos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Monetization</h4>
+                    <ul>
+                        <li><a href="#">Affiliate Partners</a></li>
+                        <li><a href="#">Advertise With Us</a></li>
+                        <li><a href="#">Sponsored Content</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ModernHub. All rights reserved.</p>
+                <p class="disclosure">Disclosure: This site contains affiliate links. We may earn a commission if you make a purchase through our links.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Load all blog posts on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const blogGrid = document.getElementById('blogGrid');
+            blogGrid.innerHTML = blogPosts.map(post => `
+                <article class="post-card">
+                    <div class="post-image">${post.icon}</div>
+                    <div class="post-content">
+                        <span class="post-category">${post.category}</span>
+                        <h3 class="post-title">${post.title}</h3>
+                        <p class="post-excerpt">${post.excerpt}</p>
+                        <div class="post-meta">
+                            <span>${post.date}</span>
+                            <span>${post.readTime}</span>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        });
+    </script>
+</body>
+</html>
