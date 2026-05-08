@@ -300,3 +300,13 @@ if ('IntersectionObserver' in window) {
 }
 
 console.log('ModernHub initialized successfully! 🚀');
+{
+  id: 101,
+  title: "Top 10 Places to Visit in Chandigarh 🌳",
+  excerpt: "Discover the City Beautiful: from Rock Garden to Sukhna Lake, with travel tips & budget-friendly stays.",
+  category: "Travel",
+  date: "May 2026",
+  readTime: "6 min read",
+  icon: "🏙️",
+  link: "#chandigarh-guide" // Optional: link to full article section or external post
+}
